@@ -1,0 +1,14 @@
+* text=auto
+
+*.php text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+*.sql text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+
+.env.example text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.htaccess text eol=lf
+LICENSE text eol=lf

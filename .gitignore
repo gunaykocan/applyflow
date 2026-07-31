@@ -1,0 +1,16 @@
+/.env
+/.idea/
+/.vscode/
+/public/uploads/*
+!/public/uploads/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+/storage/resumes/*
+!/storage/resumes/.gitkeep
+/storage/sessions/*
+!/storage/sessions/.gitkeep
+/vendor/
+
+*.log
+.DS_Store
+Thumbs.db
